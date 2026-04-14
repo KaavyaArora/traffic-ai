@@ -1,0 +1,21 @@
+<additional>
+    <tlLogic id="C" type="static">
+
+        <!-- NS STRAIGHT -->
+        <phase duration="38" state="GGrrrrGGrrrrGGrrrrGGrrrr"/>
+        <phase duration="4" state="yyrrrryyrrrryyrrrryyrrrr"/>
+
+        <!-- NS LEFT -->
+        <phase duration="12" state="rrGGrrrrGGrrrrGGrrrrGGrr"/>
+        <phase duration="4" state="rryyrrrryyrrrryyrrrryyrr"/>
+
+        <!-- EW STRAIGHT -->
+        <phase duration="60" state="rrrrGGrrrrGGrrrrGGrrrrGG"/>
+        <phase duration="4" state="rrrryyrrrryyrrrryyrrrryy"/>
+
+        <!-- EW LEFT -->
+        <phase duration="10" state="rrrrrrGGrrrrrrGGrrrrrrGG"/>
+        <phase duration="4" state="rrrrrryyrrrrrryyrrrrrryy"/>
+
+    </tlLogic>
+</additional>

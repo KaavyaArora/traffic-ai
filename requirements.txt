@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+opencv-python
+numpy
+ultralytics
+sumolib
+traci
+matplotlib
